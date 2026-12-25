@@ -647,6 +647,9 @@ html, body { margin: 0; padding: 0; }
 .wip-offre h3 { font-family: var(--display); font-weight: 800; font-stretch: 125%; font-size: 21px; line-height: 1.1; text-transform: uppercase; }
 .wip-offre-prix { margin: var(--sp-3) 0; font-size: var(--fs-sm); color: var(--beton-c); }
 .wip-offre-prix b { font-family: var(--display); font-weight: 900; font-stretch: 118%; font-size: 46px; line-height: 1; letter-spacing: -.03em; color: var(--magnesie); }
+.wip-offre-prix s { margin-right: 12px; font-family: var(--display); font-weight: 700; font-stretch: 112%; font-size: 28px; color: var(--beton-c); text-decoration-thickness: 2px; text-decoration-color: var(--d25); }
+@media (max-width: 700px) { .wip-offre-prix s { margin-right: 6px; font-size: 22px; } .wip-offre-prix b { font-size: 40px; } }
+.wip-offre-eco { align-self: flex-start; margin-top: var(--sp-2); padding: 5px 10px; background: var(--bleu-c); color: var(--fonte); font-size: var(--fs-sm); font-weight: 600; }
 .wip-offre-ligne { font-size: var(--fs-sm); line-height: 1.5; color: var(--beton-c); }
 .wip-offre-lien { margin-top: var(--sp-4); font-weight: 600; color: var(--bleu-c); }
 .wip-offre:hover .wip-offre-lien { text-decoration: underline; }
@@ -723,7 +726,9 @@ html, body { margin: 0; padding: 0; }
 .wip-hero .wip-hero-voile { background: linear-gradient(180deg, rgba(11,13,12,.72) 0%, rgba(11,13,12,.66) 45%, rgba(11,13,12,.97) 100%); }
 .wip-hero .wip-sous { color: var(--magnesie); }
 .wip-appel .wip-appel-in { padding-left: var(--gutter); padding-right: var(--gutter); }
-.wip-coachs .wip-coach { padding-top: var(--sp-5); }
+.wip-coachs .wip-coach { border-top: 0; padding-top: 0; }
+.wip-coach-credit { position: absolute; left: 10px; bottom: 10px; z-index: 2; padding: 4px 7px; background: rgba(11,13,12,.72); color: var(--magnesie); font-family: var(--mono); font-size: 10px; }
+@media (min-width: 561px) and (max-width: 1100px) { .wip-coachs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 </style>
 <noscript><style>
@@ -986,12 +991,15 @@ html, body { margin: 0; padding: 0; }
       </header>
       <div class="wip-coachs">
         <figure class="wip-coach wip-rev">
-          <figcaption><span class="wip-coach-nom">Sébastien</span><span class="wip-coach-role">Cofondateur · coach plateau &amp; Hyrox</span><div class="wip-coach-traits" aria-hidden="true"><i style="--t: var(--d25)"></i><i class="anneau" style="--t: var(--d25)"></i></div></figcaption>
+          <div class="wip-coach-img wip-coupe-photo"><img src="media/equipe/sebastien.jpg" alt="Sébastien pendant une séance en salle." loading="lazy" decoding="async"></div>
+          <figcaption><span class="wip-coach-nom">Sébastien</span><span class="wip-coach-role">Cofondateur · futur coach</span><div class="wip-coach-traits" aria-hidden="true"><i style="--t: var(--d25)"></i><i class="anneau" style="--t: var(--d25)"></i></div></figcaption>
         </figure>
         <figure class="wip-coach wip-rev" data-delai="1">
+          <div class="wip-coach-img wip-coupe-photo vide"><span>Photo à venir</span></div>
           <figcaption><span class="wip-coach-nom">Simon</span><span class="wip-coach-role">Cofondateur · coach plateau &amp; haltérophilie</span><div class="wip-coach-traits" aria-hidden="true"><i style="--t: var(--d25)"></i><i style="--t: var(--bleu-c)"></i></div></figcaption>
         </figure>
         <figure class="wip-coach wip-rev" data-delai="2">
+          <div class="wip-coach-img wip-coupe-photo"><img src="media/equipe/sabrina.jpg" alt="Sabrina, souriante, en salle." loading="lazy" decoding="async"></div>
           <figcaption><span class="wip-coach-nom">Sabrina</span><span class="wip-coach-role">Cofondatrice · direction administrative</span></figcaption>
         </figure>
       </div>
@@ -1035,23 +1043,23 @@ html, body { margin: 0; padding: 0; }
       <div class="wip-offres">
         <a href="https://resawip.app/fondateurs" class="wip-offre wip-coupe" style="--c: var(--d25)">
           <h3>Cross-training &amp; Hyrox</h3>
-          <span class="wip-offre-prix"><b>85 €</b> TTC / mois</span>
+          <span class="wip-offre-prix"><span class="wip-sr">Tarif à l'ouverture : </span><s>95 €</s><span class="wip-sr"> Tarif fondateur : </span><b>85 €</b> TTC / mois</span>
           <span class="wip-offre-ligne">Séances illimitées, sur réservation selon les places</span>
           <span class="wip-offre-ligne">50 places fondateur</span>
-          <span class="wip-offre-ligne">Tarif prévu à l'ouverture : 95 € / mois</span>
+          <span class="wip-offre-eco">120 € d'économie par an</span>
           <span class="wip-offre-lien">Voir cette formule →</span>
         </a>
         <a href="https://resawip.app/fondateurs" class="wip-offre wip-coupe" style="--c: var(--terre)">
           <h3>Pole dance</h3>
-          <span class="wip-offre-prix"><b>116 €</b> TTC / mois</span>
+          <span class="wip-offre-prix"><span class="wip-sr">Tarif à l'ouverture : </span><s>129 €</s><span class="wip-sr"> Tarif fondateur : </span><b>116 €</b> TTC / mois</span>
           <span class="wip-offre-ligne">2 séances par semaine</span>
           <span class="wip-offre-ligne">25 places fondateur</span>
-          <span class="wip-offre-ligne">Tarif prévu à l'ouverture : 129 € / mois</span>
+          <span class="wip-offre-eco">156 € d'économie par an</span>
           <span class="wip-offre-lien">Voir cette formule →</span>
         </a>
       </div>
       <a href="https://resawip.app/fondateurs" class="wip-cta wip-cta-lg">Prendre ma place<i aria-hidden="true">→</i></a>
-      <p class="wip-mentions">Engagement 12 mois. Le premier mois est réglé à l'inscription, et l'abonnement commence à l'ouverture de la salle. Conditions complètes sur la page de l'offre. Une question ? <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a> ou <a href="tel:+33780335321" style="text-decoration: underline">07 80 33 53 21</a>.</p>
+      <p class="wip-mentions">Prix barré : tarif public prévu à l'ouverture, avec le même engagement de 12 mois. Le premier mois est réglé à l'inscription, et l'abonnement commence à l'ouverture de la salle. Conditions complètes sur la page de l'offre. Une question ? <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a> ou <a href="tel:+33780335321" style="text-decoration: underline">07 80 33 53 21</a>.</p>
     </div>
   </section>
 
@@ -1360,7 +1368,7 @@ html, body { margin: 0; padding: 0; }
     {
      "@type": "Person",
      "name": "Sébastien",
-     "jobTitle": "Coach cross-training et Hyrox, cofondateur",
+     "jobTitle": "Cofondateur, futur coach",
      "worksFor": {
       "@id": "https://wipathletics.fr/#salle"
      }
