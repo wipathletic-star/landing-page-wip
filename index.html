@@ -591,7 +591,7 @@ html, body { margin: 0; padding: 0; }
 .wip-planning-note { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); font-family: var(--mono); font-size: var(--fs-micro); letter-spacing: .06em; color: var(--beton-c); }
 
 /* ═══ COACHCARD — CD : image 3:4, nom uppercase 125, rôle, traits de discipline ═══ */
-.wip-coachs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-5); }
+.wip-coachs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); }
 .wip-coach { display: flex; flex-direction: column; gap: var(--sp-4); border-top: 4px solid var(--bleu); padding-top: var(--sp-4); }
 .wip-coach-img { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--fonte-1); }
 .wip-coach-img img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(.28) contrast(1.06); transform: scale(1); transition: transform var(--dur-5) var(--ease-out); }
@@ -975,13 +975,13 @@ html, body { margin: 0; padding: 0; }
     </div>
   </section>
 
-  <!-- ————— 05 · l'équipe — CoachCard × 4, les quatre du brand book §1 ————— -->
+  <!-- ————— 05 · l'équipe — CoachCard × 3 ————— -->
   <section class="wip-sec clair" id="equipe">
     <div class="wip-wrap wip-sec-in">
       <header class="wip-tsec wip-rev">
         <div class="wip-tsec-oeil"><i>05</i><span>L'équipe</span></div>
         <h2>Des coachs qui accompagnent, pas qui impressionnent</h2>
-        <p class="wip-tsec-intro">Quatre personnes ont ouvert cette salle. Leur travail n'est pas de vous montrer ce qu'ils savent faire : c'est de comprendre ce que vous pouvez faire aujourd'hui.</p>
+        <p class="wip-tsec-intro">Trois personnes ont ouvert cette salle. Leur travail n'est pas de vous montrer ce qu'ils savent faire : c'est de comprendre ce que vous pouvez faire aujourd'hui.</p>
         <div class="wip-tsec-filet" aria-hidden="true"></div>
       </header>
       <div class="wip-coachs">
@@ -993,9 +993,6 @@ html, body { margin: 0; padding: 0; }
         </figure>
         <figure class="wip-coach wip-rev" data-delai="2">
           <figcaption><span class="wip-coach-nom">Sabrina</span><span class="wip-coach-role">Cofondatrice · direction administrative</span></figcaption>
-        </figure>
-        <figure class="wip-coach wip-rev" data-delai="3">
-          <figcaption><span class="wip-coach-nom">Benjamin</span><span class="wip-coach-role">Cofondateur</span></figcaption>
         </figure>
       </div>
     </div>
