@@ -11,7 +11,7 @@
      ═══════════════════════════════════════════════════════════════════════ -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Mot-clé devant, marque derrière : « WIP Athletics » n'est pas encore une
-     requête (la salle ouvre le 31/10). Ce que les gens tapent, c'est « salle
+     requête (la salle ouvre le 05/02/2027). Ce que les gens tapent, c'est « salle
      de sport Amboise ». À inverser le jour où la marque sera cherchée pour
      elle-même.
 
@@ -26,7 +26,7 @@
      au-dessus, et les trois disciplines valent plus de requêtes.
      ⚠ Toute réécriture doit être re-mesurée, pas comptée en caractères. -->
 <title>Salle de sport à Amboise (37) : cross-training, Hyrox, pole dance</title>
-<meta name="description" content="Salle de sport à Amboise (37), 25 min de Tours : cross-training, Hyrox, pole dance, open gym. Tous niveaux. Ouverture le 31 octobre 2026, essai offert.">
+<meta name="description" content="Salle de sport à Amboise (37), 25 min de Tours : cross-training, Hyrox, pole dance, open gym. Tous niveaux. Ouverture prévue le 5 février 2027.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0B0D0C">
 
@@ -39,19 +39,19 @@
      1200 × 630 = le format qu'ils recadrent le moins. -->
 <meta property="og:site_name" content="WIP Athletics">
 <meta property="og:url" content="https://wipathletics.fr/">
-<meta property="og:title" content="WIP Athletics — Salle de sport à Amboise (37), ouverture le 31 octobre 2026">
-<meta property="og:description" content="Cross-training, préparation Hyrox, pole dance, haltérophilie et open gym sur 1 000 m² à Amboise, à 25 min de Tours. Cours en petits groupes, tous niveaux. Séance d'essai offerte, à réserver dès maintenant pour l'ouverture.">
+<meta property="og:title" content="WIP Athletics — Salle de sport à Amboise (37), ouverture le 5 février 2027">
+<meta property="og:description" content="Cross-training, préparation Hyrox, pole dance, haltérophilie et open gym à Amboise, à 25 min de Tours. Cours en petits groupes, tous niveaux. 75 places de membre fondateur, à tarif garanti à vie.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:image" content="https://wipathletics.fr/media/og-wip-athletics.jpg">
+<meta property="og:image" content="https://wipathletics.fr/og-wip-athletics-2027.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="WIP Athletics — Work. Improve. Progress. Salle de sport à Amboise, ouverture le 31 octobre 2026.">
+<meta property="og:image:alt" content="WIP Athletics — Work. Improve. Progress. Salle de sport à Amboise, ouverture le 5 février 2027.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="WIP Athletics — Salle de sport à Amboise (37), ouverture le 31 octobre 2026">
-<meta name="twitter:description" content="Cross-training, Hyrox, pole dance, haltérophilie et open gym sur 1 000 m² à Amboise. Séance d'essai offerte.">
-<meta name="twitter:image" content="https://wipathletics.fr/media/og-wip-athletics.jpg">
-<meta name="twitter:image:alt" content="WIP Athletics — Work. Improve. Progress. Salle de sport à Amboise, ouverture le 31 octobre 2026.">
+<meta name="twitter:title" content="WIP Athletics — Salle de sport à Amboise (37), ouverture le 5 février 2027">
+<meta name="twitter:description" content="Cross-training, Hyrox, pole dance, haltérophilie et open gym à Amboise. 75 places de membre fondateur.">
+<meta name="twitter:image" content="https://wipathletics.fr/og-wip-athletics-2027.jpg">
+<meta name="twitter:image:alt" content="WIP Athletics — Work. Improve. Progress. Salle de sport à Amboise, ouverture le 5 février 2027.">
 <link rel="icon" href="logo/wip-logo-signature-blanc.svg" type="image/svg+xml">
 <link rel="icon" href="logo/png/wip-favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="logo/png/wip-apple-touch-icon-180.png">
@@ -111,6 +111,7 @@ html, body { margin: 0; padding: 0; }
   --trait:    #D2D1C8;
   --trait-n:  #232620;
   --trait-n2: #33372F;
+  --terre:    #B5573A;
   --bleu:     #1B44C8;
   --bleu-c:   #6A8AF0;
   --chrome:   #B4B9BC;
@@ -505,10 +506,12 @@ html, body { margin: 0; padding: 0; }
 .wip-carte-img.vide::after { content: none; }
 .wip-carte-img.vide span.brief { font-family: var(--mono); font-size: 9px; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--beton-c); text-align: center; max-width: 20ch; line-height: 1.7; padding: var(--sp-4); }
 
-/* le badge « visuel provisoire » — même règle que sur index.html */
-.wip-carte[data-provisoire] .wip-carte-img::before { content: 'Visuel provisoire'; position: absolute; top: 0; right: 0; z-index: 3; background: var(--bleu); color: #fff; font-family: var(--mono); font-size: 8px; letter-spacing: .11em; text-transform: uppercase; padding: 6px 9px; }
+/* le badge d'origine de l'image : vue 3D du projet ou image d'illustration */
+.wip-carte[data-visuel] .wip-carte-img::before { content: 'Image d\2019illustration'; position: absolute; top: 0; right: 0; z-index: 3; background: var(--bleu); color: #fff; font-family: var(--mono); font-size: 8px; letter-spacing: .11em; text-transform: uppercase; padding: 6px 9px; }
 
 /* ═══ TROIS VERBES — pas de composant CD : trois cartes sans image ═══ */
+.wip-carte[data-visuel="Vue 3D"] .wip-carte-img::before { content: 'Vue 3D'; }
+
 .wip-verbes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
 .wip-verbe { padding: var(--sp-6) var(--sp-5) var(--sp-6); background: var(--fonte-2); box-shadow: inset 0 0 0 1px var(--trait-n); border-top: 4px solid var(--c); }
 .wip-verbe h3 { font-family: var(--display); font-weight: 900; font-stretch: 125%; font-size: clamp(28px, 3.4vw, 44px); line-height: 1; letter-spacing: var(--ls-display); text-transform: uppercase; }
@@ -589,7 +592,7 @@ html, body { margin: 0; padding: 0; }
 
 /* ═══ COACHCARD — CD : image 3:4, nom uppercase 125, rôle, traits de discipline ═══ */
 .wip-coachs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-5); }
-.wip-coach { display: flex; flex-direction: column; gap: var(--sp-4); }
+.wip-coach { display: flex; flex-direction: column; gap: var(--sp-4); border-top: 4px solid var(--bleu); padding-top: var(--sp-4); }
 .wip-coach-img { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--fonte-1); }
 .wip-coach-img img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(.28) contrast(1.06); transform: scale(1); transition: transform var(--dur-5) var(--ease-out); }
 .wip-coach:hover .wip-coach-img img { transform: scale(1.05); }
@@ -611,7 +614,7 @@ html, body { margin: 0; padding: 0; }
 .wip-tuile { position: relative; overflow: hidden; background: var(--fonte-1); }
 .wip-tuile img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(.28) contrast(1.06); transform: scale(1); transition: transform var(--dur-5) var(--ease-out); }
 .wip-tuile:hover img { transform: scale(1.04); }
-.wip-tuile figcaption { position: absolute; left: var(--sp-3); bottom: var(--sp-3); padding: 5px 9px; background: var(--fonte); color: var(--magnesie); font-family: var(--mono); font-size: 10px; letter-spacing: var(--ls-label); text-transform: uppercase; opacity: 0; transform: translateY(6px); transition: all var(--dur-2) var(--ease-drive); }
+.wip-tuile figcaption { position: absolute; left: var(--sp-3); bottom: var(--sp-3); padding: 5px 9px; background: var(--fonte); color: var(--magnesie); font-family: var(--mono); font-size: 10px; letter-spacing: var(--ls-label); text-transform: uppercase; }
 .wip-tuile:hover figcaption { opacity: 1; transform: none; }
 .wip-tuile.vide { display: grid; place-items: center; background: repeating-linear-gradient(126.87deg, var(--fonte-1) 0 14px, var(--fonte-2) 14px 28px); }
 .wip-tuile.vide span { font-family: var(--mono); font-size: 9px; letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--beton-c); text-align: center; max-width: 24ch; line-height: 1.7; padding: var(--sp-4); }
@@ -638,106 +641,19 @@ html, body { margin: 0; padding: 0; }
 /* la section finale garde le fond papier d'index.html : sur une page noire, elle doit porter sa propre couleur de texte */
 .wip-final { color: var(--fonte); }
 
-/* ———————————————— formulaire de pré-inscription ————————————————
-   Le seul endroit de la page où l'on demande quelque chose au visiteur.
-   Trois champs saisis, pas cinq : chaque champ ajouté coûte des contacts,
-   et la mesure qui compte d'ici le 31 octobre est le nombre de contacts
-   collectés (§5 quater du brand book). Le téléphone est requis parce que
-   le texte juste au-dessus promet un rappel — promettre un rappel sans
-   relever de numéro, c'est perdre le contact.
-
-   Back-end : Google Forms en POST direct, sans iframe (constante
-   FORM_GOOGLE dans le script en bas de page). La page garde donc
-   intégralement sa mise en page, sa typographie et sa grammaire d'angles. */
-.wip-inscription { max-width: 470px; margin: 0 auto; text-align: left; }
-.wip-inscription .wip-rangee { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
-@media (max-width: 520px) { .wip-inscription .wip-rangee { grid-template-columns: 1fr; } }
-
-.wip-champ { display: block; margin-bottom: 15px; }
-.wip-champ > span {
-  display: block; font-family: var(--mono); font-size: 10px; font-weight: 500;
-  letter-spacing: .12em; text-transform: uppercase; color: var(--beton-f);
-  margin-bottom: 7px;
-}
-.wip-champ > span em { font-style: normal; color: var(--bleu); }
-
-.wip-inscription input[type="text"],
-.wip-inscription input[type="tel"],
-.wip-inscription input[type="email"] {
-  --chanfrein: 10px; --talon: 7px;
-  width: 100%; padding: 13px 14px; min-height: 48px;
-  font-family: var(--display); font-size: 15.5px; font-stretch: 100%; font-weight: 400;
-  color: var(--fonte); background: var(--magnesie);
-  border: none; box-shadow: inset 0 0 0 1px var(--trait);
-  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--chanfrein)), calc(100% - var(--chanfrein)) 100%, 0 100%);
-  border-bottom-left-radius: var(--talon);
-  transition: box-shadow .18s ease;
-}
-.wip-inscription input::placeholder { color: #A6A9A2; }
-/* le clip-path rognerait l'outline du navigateur : anneau intérieur, comme les CTA */
-.wip-inscription input:focus { outline: none; box-shadow: inset 0 0 0 2px var(--bleu); }
-.wip-champ.wip-err input { box-shadow: inset 0 0 0 1.5px var(--d25); }
-.wip-champ.wip-err input:focus { box-shadow: inset 0 0 0 2px var(--d25); }
-.wip-champ b {
-  display: none; font-family: var(--mono); font-size: 11px; font-weight: 500;
-  color: var(--d25); margin-top: 6px;
-}
-.wip-champ.wip-err b { display: block; }
-
-/* Discipline : des étiquettes chanfreinées plutôt qu'un menu déroulant.
-   Un clic au lieu de trois, et le menu natif est le seul élément de la page
-   que l'on ne peut pas dessiner. Facultatif — il qualifie, il ne filtre pas. */
-.wip-puces { display: flex; flex-wrap: wrap; gap: 8px; }
-.wip-puces label { position: relative; }
-.wip-puces input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
-.wip-puces span {
-  --chanfrein: 8px; --talon: 6px;
-  display: block; padding: 9px 13px; min-height: 38px;
-  font-family: var(--mono); font-size: 11px; letter-spacing: .04em;
-  color: var(--beton-f); background: var(--magnesie);
-  box-shadow: inset 0 0 0 1px var(--trait);
-  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--chanfrein)), calc(100% - var(--chanfrein)) 100%, 0 100%);
-  border-bottom-left-radius: var(--talon);
-  transition: color .18s ease, box-shadow .18s ease, background .18s ease;
-}
-.wip-puces input:checked + span { color: #fff; background: var(--bleu); box-shadow: none; }
-.wip-puces input:focus-visible + span { box-shadow: inset 0 0 0 2px var(--bleu); }
-.wip-puces label:hover span { color: var(--fonte); }
-.wip-puces input:checked + span:hover { color: #fff; }
-
-/* accent-color : la case native reste accessible et prend la couleur de marque */
-.wip-accord { display: flex; gap: 11px; align-items: flex-start; margin: 20px 0 22px; }
-.wip-accord input { accent-color: var(--bleu); width: 18px; height: 18px; margin: 2px 0 0; flex: none; cursor: pointer; }
-.wip-accord span { font-size: 13.5px; line-height: 1.5; color: var(--encre); }
-.wip-accord.wip-err span { color: var(--d25); }
-
-.wip-inscription button.wip-cta { background: var(--bleu); color: #fff; width: 100%; justify-content: center; padding: 17px 30px; font-size: 15px; }
-.wip-inscription button.wip-cta[disabled] { opacity: .55; cursor: progress; }
+/* ———————————————— offre fondateur ———————————————— */
+.wip-offres { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); max-width: 820px; margin: 0 auto 36px; text-align: left; }
+.wip-offre { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-6) var(--sp-5); background: var(--fonte); color: var(--magnesie); border-top: 4px solid var(--c); }
+.wip-offre h3 { font-family: var(--display); font-weight: 800; font-stretch: 125%; font-size: 21px; line-height: 1.1; text-transform: uppercase; }
+.wip-offre-prix { margin: var(--sp-3) 0; font-size: var(--fs-sm); color: var(--beton-c); }
+.wip-offre-prix b { font-family: var(--display); font-weight: 900; font-stretch: 118%; font-size: 46px; line-height: 1; letter-spacing: -.03em; color: var(--magnesie); }
+.wip-offre-ligne { font-size: var(--fs-sm); line-height: 1.5; color: var(--beton-c); }
+.wip-offre-lien { margin-top: var(--sp-4); font-weight: 600; color: var(--bleu-c); }
+.wip-offre:hover .wip-offre-lien { text-decoration: underline; }
+.wip-final .wip-mentions { margin: 28px auto 0; max-width: 560px; font-size: 13px; text-align: center; }
+@media (max-width: 700px) { .wip-offres { grid-template-columns: 1fr; } }
 
 .wip-mentions { margin: 18px 0 0; font-size: 12px; line-height: 1.7; color: var(--beton-f); max-width: none; text-align: left; }
-
-/* Confirmation : elle remplace le formulaire, elle ne s'ajoute pas dessous —
-   le visiteur doit voir que quelque chose a changé sans avoir à chercher. */
-.wip-merci { display: none; padding: 26px 24px; background: var(--magnesie); border-left: 3px solid var(--bleu); text-align: left; }
-.wip-merci.vu-envoye { display: block; }
-.wip-merci h3 { font-family: var(--display); font-weight: 900; font-stretch: 112%; font-size: 22px; letter-spacing: -.02em; }
-.wip-merci p { margin: 10px 0 0; font-size: 15px; text-align: left; max-width: none; }
-.wip-merci-oeil { display: block; margin-bottom: 12px; color: var(--bleu); }
-.wip-merci-fin { font-size: 13.5px; margin-top: 18px; }
-/* ⚠ Préfixé `.wip` (0,2,0). Sans lui, `.wip a { color: inherit }` (0,1,1) gagne
-   et le bouton s'affiche magnésie sur magnésie — le piège déjà rencontré deux fois. */
-.wip .wip-merci-ig {
-  display: inline-flex; align-items: center; gap: 9px;
-  margin-top: 20px; padding: 12px 18px;
-  background: var(--fonte); color: var(--magnesie);
-  font-weight: 650; font-size: 14px; letter-spacing: -.01em;
-  transition: background 180ms ease, transform 180ms ease;
-}
-.wip .wip-merci-ig i { font-style: normal; font-size: 13px; }
-.wip .wip-merci-ig:hover, .wip .wip-merci-ig:focus-visible { background: var(--bleu); transform: translateY(-1px); }
-.wip-inscription.wip-envoye form { display: none; }
-
-
 
 /* ═══ SITEFOOTER — CD ═══ */
 .wip-pied { background: var(--fonte); border-top: 1px solid var(--trait-n); padding: var(--sp-9) 0 var(--sp-6); color: var(--beton-c); }
@@ -801,6 +717,13 @@ html, body { margin: 0; padding: 0; }
   .wip-rev { transform: none; opacity: 1; }
 
 }
+
+/* ═══ corrections de mise en ligne — 25/12/2026 ═══ */
+.wip-offres .wip-offre h3 { color: var(--magnesie); }
+.wip-hero .wip-hero-voile { background: linear-gradient(180deg, rgba(11,13,12,.72) 0%, rgba(11,13,12,.66) 45%, rgba(11,13,12,.97) 100%); }
+.wip-hero .wip-sous { color: var(--magnesie); }
+.wip-appel .wip-appel-in { padding-left: var(--gutter); padding-right: var(--gutter); }
+.wip-coachs .wip-coach { padding-top: var(--sp-5); }
 
 </style>
 <noscript><style>
@@ -891,11 +814,10 @@ html, body { margin: 0; padding: 0; }
       <div class="wip-liens" id="wip-menu">
         <a href="#espaces">Les espaces</a>
         <a href="#objections">On se parle</a>
-        <a href="#planning">Planning</a>
         <a href="#equipe">L'équipe</a>
         <a href="#galerie">La salle</a>
       </div>
-      <a href="#reserver" class="wip-cta wip-cta-sm">Séance d'essai<i aria-hidden="true">→</i></a>
+      <a href="#fondateurs" class="wip-cta wip-cta-sm">Offre fondateur<i aria-hidden="true">→</i></a>
     </div>
   </nav>
 
@@ -904,11 +826,9 @@ html, body { margin: 0; padding: 0; }
    <div class="wip-hero-piste">
     <div class="wip-hero-colle">
     <div class="wip-hero-fond" aria-hidden="true">
-      <video class="wip-hero-video" data-src="media/wip-hero.mp4" muted loop playsinline preload="none" tabindex="-1"></video>
+      <img class="wip-hero-video" src="email/fondateurs/visite-halle.jpg" alt="" fetchpriority="high">
       <div class="wip-hero-voile"></div>
     </div>
-    <button class="wip-hero-pause" type="button" hidden><i aria-hidden="true">❚❚</i><span>Pause</span></button>
-
     <div class="wip-wrap wip-hero-in">
       <div class="wip-hero-tags">
         <span class="wip-tag" style="--t: var(--d25)"><i aria-hidden="true"></i>Plateau</span>
@@ -932,7 +852,7 @@ html, body { margin: 0; padding: 0; }
       </div>
       <p class="wip-sous">Une salle où l'on vient prendre soin de soi, pas battre un record. Des coachs qui adaptent chaque séance à ce que vous pouvez faire aujourd'hui, douze personnes par cours, et un canapé pour rester après. <b>Quel que soit votre niveau — y compris zéro.</b></p>
       <div class="wip-actions">
-        <a href="#reserver" class="wip-cta wip-cta-lg">Réserver ma séance d'essai<i aria-hidden="true">→</i></a>
+        <a href="https://resawip.app/fondateurs" class="wip-cta wip-cta-lg">Devenir membre fondateur<i aria-hidden="true">→</i></a>
         <a href="#espaces" class="wip-cta-fant wip-cta-lg">Voir les espaces<i aria-hidden="true">↓</i></a>
       </div>
     </div>
@@ -950,55 +870,55 @@ html, body { margin: 0; padding: 0; }
         <div class="wip-tsec-filet" aria-hidden="true"></div>
       </header>
       <div class="wip-cartes">
-        <a href="#reserver" class="wip-carte wip-coupe wip-rev" style="--c: var(--d25)" data-provisoire>
-          <div class="wip-carte-img"><img src="media/provisoire-cf.jpg" alt="Plateau de cross-training : barres au sol, rameurs et anneaux sous la charpente." loading="lazy" decoding="async" style="object-position: 50% 82%"><span class="wip-carte-idx">01</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
+        <a href="#fondateurs" class="wip-carte wip-coupe wip-rev" style="--c: var(--d25)" data-visuel="Vue 3D">
+          <div class="wip-carte-img"><img src="email/fondateurs/visite-halle.jpg" alt="Vue 3D du plateau de cross-training : rameurs, haltères, plateformes et barres sous la charpente." loading="lazy" decoding="async" style="object-position: 50% 82%"><span class="wip-carte-idx">01</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
           <div class="wip-carte-corps">
             <h3>Plateau cross-training</h3>
             <p>Les mouvements de la vie — se relever, porter, pousser, tirer — en petit groupe. Chaque exercice a sa version pour celui qui débute. Les créneaux Hyrox s'y passent aussi, sans dossard obligatoire.</p>
-            <ul class="wip-carte-meta"><li class="wip-coupe">60 min</li><li class="wip-coupe">12 max</li><li class="wip-coupe">420 m²</li></ul>
+            <ul class="wip-carte-meta"><li class="wip-coupe">60 min</li><li class="wip-coupe">12 max</li><li class="wip-coupe">Tous niveaux</li></ul>
           </div>
-          <span class="wip-carte-lien">Réserver un essai</span>
+          <span class="wip-carte-lien">Voir l'offre fondateur</span>
         </a>
         <!-- Le Hyrox suit le plateau parce qu'il s'y pratique : ce n'est pas un
              cinquième lieu, c'est un format de course sur des créneaux dédiés.
              Le nommer ici répond à ceux qui cherchent « Hyrox Amboise » sans
              pour autant en faire un territoire (§5 bis). -->
-        <a href="#reserver" class="wip-carte wip-coupe wip-rev" data-delai="1" style="--c: var(--d25)" data-provisoire>
-          <div class="wip-carte-img"><img src="media/provisoire-vie-02.jpg" alt="Mur de matériel : wall balls alignées au-dessus d'un râtelier d'haltères." loading="lazy" decoding="async" style="object-position: 50% 30%"><span class="wip-carte-idx">02</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
+        <a href="#fondateurs" class="wip-carte wip-coupe wip-rev" data-delai="1" style="--c: var(--d25)" data-visuel="Image d'illustration">
+          <div class="wip-carte-img"><img src="media/web/provisoire-vie-02.jpg" alt="Mur de matériel : wall balls alignées au-dessus d'un râtelier d'haltères." loading="lazy" decoding="async" style="object-position: 50% 30%"><span class="wip-carte-idx">02</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
           <div class="wip-carte-corps">
             <h3>Hyrox</h3>
-            <p>Huit kilomètres de course entrecoupés de huit ateliers de force, identiques partout dans le monde. Ça se passe sur le plateau, sur des créneaux dédiés — et pas besoin de viser une course pour venir : beaucoup s'y entraînent sans jamais prendre de dossard.</p>
-            <ul class="wip-carte-meta"><li class="wip-coupe">8 km</li><li class="wip-coupe">8 ateliers</li><li class="wip-coupe">4 créneaux</li></ul>
+            <p>Huit kilomètres de course entrecoupés de huit ateliers de force, identiques partout dans le monde. Ça se passe sur le plateau, sur des créneaux dédiés — et pas besoin de viser une course pour venir : on peut s'y entraîner sans jamais prendre de dossard.</p>
+            <ul class="wip-carte-meta"><li class="wip-coupe">8 km</li><li class="wip-coupe">8 ateliers</li><li class="wip-coupe">Tous niveaux</li></ul>
             <p class="wip-carte-affil"><i aria-hidden="true"></i>Salle affiliée HYROX</p>
           </div>
-          <span class="wip-carte-lien">Réserver un essai</span>
+          <span class="wip-carte-lien">Voir l'offre fondateur</span>
         </a>
-        <a href="#reserver" class="wip-carte wip-coupe wip-rev" data-delai="2" style="--c: var(--chrome)" data-provisoire>
-          <div class="wip-carte-img"><img src="media/provisoire-pole.jpg" alt="Studio de pole dance : barre verticale, sol amortissant, lumière rasante." loading="lazy" decoding="async"><span class="wip-carte-idx">03</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
+        <a href="#fondateurs" class="wip-carte wip-coupe wip-rev" data-delai="2" style="--c: var(--chrome)" data-visuel="Vue 3D">
+          <div class="wip-carte-img"><img src="email/fondateurs/visite-pole-salon.jpg" alt="Vue 3D du studio de pole dance : barres verticales, parquet, mur rose et canapé." loading="lazy" decoding="async"><span class="wip-carte-idx">03</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
           <div class="wip-carte-corps">
             <h3>Studio pole &amp; aérien</h3>
             <p>Force, souplesse et confiance, barre après barre, à son rythme. Rideaux tirés : la première fois, on n'a pas envie d'être vue depuis le parking. On l'a prévu.</p>
-            <ul class="wip-carte-meta"><li class="wip-coupe">75 min</li><li class="wip-coupe">6 barres</li><li class="wip-coupe">4,20 m</li></ul>
+            <ul class="wip-carte-meta"><li class="wip-coupe">6 barres</li><li class="wip-coupe">Tous niveaux</li></ul>
           </div>
-          <span class="wip-carte-lien">Réserver un essai</span>
+          <span class="wip-carte-lien">Voir l'offre fondateur</span>
         </a>
-        <a href="#reserver" class="wip-carte wip-coupe wip-rev" data-delai="3" style="--c: var(--magnesie)" data-provisoire>
-          <div class="wip-carte-img"><img src="media/provisoire-open.jpg" alt="Open gym : racks, haltères alignés et plateforme d'haltérophilie." loading="lazy" decoding="async" style="object-position: 50% 72%"><span class="wip-carte-idx">04</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
+        <a href="#fondateurs" class="wip-carte wip-coupe wip-rev" data-delai="3" style="--c: var(--magnesie)" data-visuel="Image d'illustration">
+          <div class="wip-carte-img"><img src="media/web/provisoire-open.jpg" alt="Open gym : racks, haltères alignés et plateforme d'haltérophilie." loading="lazy" decoding="async" style="object-position: 50% 72%"><span class="wip-carte-idx">04</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
           <div class="wip-carte-corps">
             <h3>Open gym</h3>
             <p>Vos écouteurs, votre programme, personne à qui parler si vous n'en avez pas envie. Un coach reste dans la salle si vous avez une question — et ne vient que si vous l'appelez.</p>
-            <ul class="wip-carte-meta"><li class="wip-coupe">Accès libre</li><li class="wip-coupe">6 racks</li><li class="wip-coupe">1 plateforme</li></ul>
+            <ul class="wip-carte-meta"><li class="wip-coupe">Sur réservation</li><li class="wip-coupe">À votre rythme</li></ul>
           </div>
-          <span class="wip-carte-lien">Réserver un essai</span>
+          <span class="wip-carte-lien">Voir l'offre fondateur</span>
         </a>
-        <a href="#reserver" class="wip-carte wip-coupe wip-rev" data-delai="4" style="--c: var(--bleu-c)" data-provisoire>
-          <div class="wip-carte-img"><img src="media/provisoire-chill.jpg" alt="Zone Chill : canapés, grande table et coin café, après la séance." loading="lazy" decoding="async" style="object-position: 50% 66%"><span class="wip-carte-idx">05</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
+        <a href="#fondateurs" class="wip-carte wip-coupe wip-rev" data-delai="4" style="--c: var(--bleu-c)" data-visuel="Vue 3D">
+          <div class="wip-carte-img"><img src="email/fondateurs/visite-detente.jpg" alt="Vue 3D de la zone Chill : canapé, table haute et coin café." loading="lazy" decoding="async" style="object-position: 50% 66%"><span class="wip-carte-idx">05</span><span class="wip-carte-barre" aria-hidden="true"></span></div>
           <div class="wip-carte-corps">
             <h3>Zone Chill</h3>
             <p>Canapés, café, grande table. C'est ici que la séance se termine vraiment, et que la salle devient un endroit où on a envie de revenir. On l'a dessinée en premier, avant les racks.</p>
-            <ul class="wip-carte-meta"><li class="wip-coupe">24 places</li><li class="wip-coupe">Café</li><li class="wip-coupe">Wifi</li></ul>
+            <ul class="wip-carte-meta"><li class="wip-coupe">Canapés</li><li class="wip-coupe">Café</li></ul>
           </div>
-          <span class="wip-carte-lien">Venir voir</span>
+          <span class="wip-carte-lien">Voir l'offre fondateur</span>
         </a>
       </div>
     </div>
@@ -1048,155 +968,54 @@ html, body { margin: 0; padding: 0; }
         <div class="wip-tsec-filet" aria-hidden="true"></div>
       </header>
       <div class="wip-etapes wip-rev">
-        <div class="wip-etape"><span class="wip-etape-n">01</span><h3>Vous réservez</h3><p>Un prénom, un numéro. On vous rappelle pour trouver le créneau qui vous arrange, y compris en dehors des cours.</p><span class="wip-mono">2 minutes</span></div>
+        <div class="wip-etape"><span class="wip-etape-n">01</span><h3>Vous réservez</h3><p>Les réservations d'essai ouvriront à l'approche de l'ouverture. On l'annoncera ici et sur Instagram.</p><span class="wip-mono">Bientôt</span></div>
         <div class="wip-etape"><span class="wip-etape-n">02</span><h3>On fait connaissance</h3><p>Tour de la salle, puis on parle de vous : ce que vous cherchez, ce que vous avez déjà fait — ou jamais fait — et ce qui vous fait hésiter.</p><span class="wip-mono">20 minutes</span></div>
         <div class="wip-etape"><span class="wip-etape-n">03</span><h3>Vous bougez</h3><p>Une séance construite pour vous, à deux avec un coach. Puis vous rentrez chez vous, sans rien signer.</p><span class="wip-mono">45 minutes · offert</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ————— 05 · planning — ScheduleGrid : filtres + 7 colonnes ————— -->
-  <section class="wip-sec" id="planning">
-    <div class="wip-wrap wip-sec-in">
-      <header class="wip-tsec wip-rev">
-        <div class="wip-tsec-oeil"><i>05</i><span>Planning</span></div>
-        <h2>Le sport doit tenir dans votre semaine</h2>
-        <p class="wip-tsec-intro">Avant le travail, à midi, le soir, le samedi. Vous choisissez le créneau qui vous arrange — jamais en fonction de votre niveau : chaque cours accueille plusieurs niveaux de pratique.</p>
-        <div class="wip-tsec-filet" aria-hidden="true"></div>
-      </header>
-      <div class="wip-filtres wip-rev" role="group" aria-label="Filtrer le planning">
-        <button type="button" class="wip-coupe" data-filtre="tout" aria-pressed="true">Tout</button>
-        <button type="button" class="wip-coupe" data-filtre="ct" aria-pressed="false" style="--f: var(--d25); --ft: var(--magnesie)">Cross-training</button>
-        <button type="button" class="wip-coupe" data-filtre="hyrox" aria-pressed="false" style="--f: var(--d25); --ft: var(--magnesie)">Hyrox</button>
-        <button type="button" class="wip-coupe" data-filtre="pole" aria-pressed="false" style="--f: var(--chrome); --ft: var(--fonte)">Pole</button>
-        <button type="button" class="wip-coupe" data-filtre="og" aria-pressed="false" style="--f: var(--magnesie); --ft: var(--fonte)">Open gym</button>
-      </div>
-      <div class="wip-jours-onglets wip-rev" role="group" aria-label="Choisir un jour">
-        <button type="button" data-jour="0" aria-pressed="true">Lun</button>
-        <button type="button" data-jour="1" aria-pressed="false">Mar</button>
-        <button type="button" data-jour="2" aria-pressed="false">Mer</button>
-        <button type="button" data-jour="3" aria-pressed="false">Jeu</button>
-        <button type="button" data-jour="4" aria-pressed="false">Ven</button>
-        <button type="button" data-jour="5" aria-pressed="false">Sam</button>
-        <button type="button" data-jour="6" aria-pressed="false">Dim</button>
-      </div>
-      <div class="wip-planning wip-rev" data-delai="1">
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Lun</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>06:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>12:15</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>17:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>18:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="pole" style="--c: var(--chrome)"><b>19:45</b><span>Pole dance</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Mar</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>07:00</b><span>Cross-training</span></div>
-            <div class="wip-creneau anneau" data-d="hyrox" style="--c: var(--d25)"><b>12:15</b><span>Hyrox</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>18:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>19:45</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="og" style="--c: var(--magnesie)"><b>20:45</b><span>Open gym</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Mer</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>06:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>12:15</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="pole" style="--c: var(--chrome)"><b>17:30</b><span>Pole dance</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>18:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau anneau" data-d="hyrox" style="--c: var(--d25)"><b>19:45</b><span>Hyrox</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Jeu</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>06:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>12:15</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="pole" style="--c: var(--chrome)"><b>18:30</b><span>Pole dance</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>19:45</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="og" style="--c: var(--magnesie)"><b>20:45</b><span>Open gym</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Ven</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>07:00</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>12:15</b><span>Cross-training</span></div>
-            <div class="wip-creneau anneau" data-d="hyrox" style="--c: var(--d25)"><b>17:30</b><span>Hyrox</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>18:30</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="pole" style="--c: var(--chrome)"><b>19:45</b><span>Pole dance</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Sam</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>09:00</b><span>Cross-training</span></div>
-            <div class="wip-creneau" data-d="ct" style="--c: var(--d25)"><b>10:15</b><span>Cross-training</span></div>
-            <div class="wip-creneau anneau" data-d="hyrox" style="--c: var(--d25)"><b>11:30</b><span>Hyrox</span></div>
-            <div class="wip-creneau" data-d="pole" style="--c: var(--chrome)"><b>14:00</b><span>Pole dance</span></div>
-            <div class="wip-creneau" data-d="og" style="--c: var(--magnesie)"><b>15:30</b><span>Open gym</span></div>
-          </div>
-        </div>
-        <div class="wip-jour-bloc">
-          <div class="wip-jour-tete">Dim</div>
-          <div class="wip-jour">
-            <div class="wip-creneau" data-d="og" style="--c: var(--magnesie)"><b>09:00 – 13:00</b><span>Open gym</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="wip-planning-note wip-rev"><span>12 personnes maximum par créneau</span><span>Chaque cours accueille plusieurs niveaux</span><span>Planning définitif à l'ouverture</span></div>
-    </div>
-  </section>
-
-  <!-- ————— 06 · l'équipe — CoachCard × 4, les quatre du brand book §1 ————— -->
+  <!-- ————— 05 · l'équipe — CoachCard × 4, les quatre du brand book §1 ————— -->
   <section class="wip-sec clair" id="equipe">
     <div class="wip-wrap wip-sec-in">
       <header class="wip-tsec wip-rev">
-        <div class="wip-tsec-oeil"><i>06</i><span>L'équipe</span></div>
+        <div class="wip-tsec-oeil"><i>05</i><span>L'équipe</span></div>
         <h2>Des coachs qui accompagnent, pas qui impressionnent</h2>
         <p class="wip-tsec-intro">Quatre personnes ont ouvert cette salle. Leur travail n'est pas de vous montrer ce qu'ils savent faire : c'est de comprendre ce que vous pouvez faire aujourd'hui.</p>
         <div class="wip-tsec-filet" aria-hidden="true"></div>
       </header>
       <div class="wip-coachs">
         <figure class="wip-coach wip-rev">
-          <div class="wip-coach-img wip-coupe-photo" data-provisoire><img src="media/provisoire-coach-seb.jpg" alt="" decoding="async"></div>
           <figcaption><span class="wip-coach-nom">Sébastien</span><span class="wip-coach-role">Cofondateur · coach plateau &amp; Hyrox</span><div class="wip-coach-traits" aria-hidden="true"><i style="--t: var(--d25)"></i><i class="anneau" style="--t: var(--d25)"></i></div></figcaption>
         </figure>
         <figure class="wip-coach wip-rev" data-delai="1">
-          <div class="wip-coach-img wip-coupe-photo" data-provisoire><img src="media/provisoire-coach-simon.jpg" alt="" loading="lazy" decoding="async"></div>
           <figcaption><span class="wip-coach-nom">Simon</span><span class="wip-coach-role">Cofondateur · coach plateau &amp; haltérophilie</span><div class="wip-coach-traits" aria-hidden="true"><i style="--t: var(--d25)"></i><i style="--t: var(--bleu-c)"></i></div></figcaption>
         </figure>
         <figure class="wip-coach wip-rev" data-delai="2">
-          <div class="wip-coach-img wip-coupe-photo" data-provisoire><img src="media/provisoire-vie-03.jpg" alt="" loading="lazy" decoding="async" style="object-position: 16% 44%"></div>
           <figcaption><span class="wip-coach-nom">Sabrina</span><span class="wip-coach-role">Cofondatrice · direction administrative</span></figcaption>
         </figure>
         <figure class="wip-coach wip-rev" data-delai="3">
-          <div class="wip-coach-img wip-coupe-photo" data-provisoire><img src="media/provisoire-vie-04.jpg" alt="" loading="lazy" decoding="async" style="object-position: 64% 38%"></div>
-          <figcaption><span class="wip-coach-nom">Benjamin</span><span class="wip-coach-role">Cofondateur · <span class="wip-arenseigner">rôle à renseigner</span></span></figcaption>
+          <figcaption><span class="wip-coach-nom">Benjamin</span><span class="wip-coach-role">Cofondateur</span></figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- ————— 07 · la salle — GalleryGrid 12 colonnes, 7/5 puis 4/4/4 ————— -->
+  <!-- ————— 06 · la salle — GalleryGrid 12 colonnes, 7/5 puis 4/4/4 ————— -->
   <section class="wip-sec" id="galerie">
     <div class="wip-wrap wip-sec-in">
       <header class="wip-tsec wip-rev">
-        <div class="wip-tsec-oeil"><i>07</i><span>La salle</span></div>
-        <h2>Le chantier maintenant, la communauté à partir du 31 octobre</h2>
-        <p class="wip-tsec-intro">On photographiera les premières fois plutôt que les records, et tous les gabarits plutôt qu'un seul.</p>
+        <div class="wip-tsec-oeil"><i>06</i><span>La salle</span></div>
+        <h2>Visitez la salle avant l'ouverture</h2>
+        <p class="wip-tsec-intro">Les travaux se terminent. En attendant les vraies photos, voici les vues 3D du projet.</p>
         <div class="wip-tsec-filet" aria-hidden="true"></div>
       </header>
       <div class="wip-galerie wip-rev">
-        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 7; grid-row: span 3"><img src="media/lieu-avant-01.jpg" alt="Le hangar avant travaux : charpente et verrières, janvier 2026." loading="lazy" decoding="async"><figcaption>Le chantier — janvier 2026</figcaption></figure>
-        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 5; grid-row: span 3"><img src="media/lieu-avant-02.jpg" alt="Vue en longueur du bâtiment avant travaux." loading="lazy" decoding="async"><figcaption>Le bâtiment — avant</figcaption></figure>
-        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 4; grid-row: span 2" data-provisoire><img src="media/provisoire-vie-01.jpg" alt="" loading="lazy" decoding="async"><figcaption>Le plateau</figcaption></figure>
-        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 4; grid-row: span 2" data-provisoire><img src="media/provisoire-vie-03.jpg" alt="" loading="lazy" decoding="async"><figcaption>Un cours</figcaption></figure>
-        <figure class="wip-tuile wip-coupe-photo vide" style="grid-column: span 4; grid-row: span 2"><span>À photographier — le sol coulé, les mains pendant les travaux, la façade avec l'enseigne</span></figure>
+        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 7; grid-row: span 3"><img src="email/fondateurs/visite-ensemble.jpg" alt="Vue 3D de toute la salle, vue du dessus." loading="lazy" decoding="async"><figcaption>La salle — vue 3D</figcaption></figure>
+        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 5; grid-row: span 3"><img src="email/fondateurs/visite-accueil.jpg" alt="Vue 3D de l'accueil et de la boutique." loading="lazy" decoding="async"><figcaption>L'accueil — vue 3D</figcaption></figure>
+        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 4; grid-row: span 2"><img src="email/fondateurs/visite-vestiaires.jpg" alt="Vue 3D des vestiaires et des douches individuelles." loading="lazy" decoding="async"><figcaption>Les vestiaires — vue 3D</figcaption></figure>
+        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 4; grid-row: span 2"><img src="email/fondateurs/visite-detente.jpg" alt="Vue 3D de la zone Chill." loading="lazy" decoding="async"><figcaption>La zone Chill — vue 3D</figcaption></figure>
+        <figure class="wip-tuile wip-coupe-photo" style="grid-column: span 4; grid-row: span 2"><img src="email/fondateurs/visite-pole-salon.jpg" alt="Vue 3D du studio de pole dance." loading="lazy" decoding="async"><figcaption>Le studio pole — vue 3D</figcaption></figure>
       </div>
     </div>
   </section>
@@ -1205,75 +1024,37 @@ html, body { margin: 0; padding: 0; }
   <div class="wip-appel wip-a-trame" id="essai">
     <svg class="wip-trame" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#sig-trame)"/></svg>
     <div class="wip-wrap wip-appel-in">
-      <h2>Première séance offerte</h2>
-      <a href="#reserver" class="wip-cta wip-cta-os wip-cta-lg">Réserver<i aria-hidden="true">→</i></a>
-      <p>Il y a toujours une bonne raison de venir. Vous n'avez pas besoin d'être plus fort, plus souple ou plus sûr de vous pour pousser la porte : vous pouvez commencer exactement comme vous êtes. La salle ouvre le samedi 31 octobre 2026 ; votre séance se réserve dès maintenant.</p>
+      <h2>75 places de membre fondateur</h2>
+      <a href="https://resawip.app/fondateurs" class="wip-cta wip-cta-os wip-cta-lg">Choisir ma formule<i aria-hidden="true">→</i></a>
+      <p>Il y a toujours une bonne raison de venir. Vous n'avez pas besoin d'être plus fort, plus souple ou plus sûr de vous pour pousser la porte : vous pouvez commencer exactement comme vous êtes. L'ouverture est prévue le vendredi 5 février 2027.</p>
     </div>
   </div>
 
-  <!-- ————— réserver — le formulaire d'index.html, tel quel ————— -->
-  <section class="wip-final" id="reserver">
+  <!-- ————— offre fondateur — remplace le formulaire de pré-inscription (25/12/2026) ————— -->
+  <section class="wip-final" id="fondateurs">
     <div class="wip-wrap">
-      <h2>Venez voir.<br>C'est tout ce qu'on demande.</h2>
-      <p>Rien à payer, on vous rappelle avant. 45 minutes, offertes, sans engagement.</p>
-      <div class="wip-inscription" id="wip-inscription">
-        <form id="wip-form" novalidate>
-          <div class="wip-rangee">
-            <label class="wip-champ" for="wip-prenom">
-              <span>Prénom <em>*</em></span>
-              <input type="text" id="wip-prenom" name="prenom" autocomplete="given-name" required>
-              <b>Indiquez votre prénom.</b>
-            </label>
-            <label class="wip-champ" for="wip-tel">
-              <span>Téléphone <em>*</em></span>
-              <input type="tel" id="wip-tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78" required>
-              <b>Un numéro à 10 chiffres.</b>
-            </label>
-          </div>
-
-          <label class="wip-champ" for="wip-email">
-            <span>E-mail <em>*</em></span>
-            <input type="email" id="wip-email" name="email" autocomplete="email" inputmode="email" placeholder="prenom@exemple.fr" required>
-            <b>Cette adresse ne semble pas valide.</b>
-          </label>
-
-          <!-- Facultatif : sert à orienter le rappel, pas à filtrer les gens.
-               Un visiteur qui ne coche rien reste un contact complet. -->
-          <div class="wip-champ" role="group" aria-labelledby="wip-lbl-interet">
-            <span id="wip-lbl-interet">Ce qui vous attire <em>(facultatif)</em></span>
-            <div class="wip-puces">
-              <label><input type="radio" name="interet" value="Cross-training"><span>Cross-training</span></label>
-              <label><input type="radio" name="interet" value="Hyrox"><span>Hyrox</span></label>
-              <label><input type="radio" name="interet" value="Pole dance"><span>Pole dance</span></label>
-              <label><input type="radio" name="interet" value="Open gym"><span>Open gym</span></label>
-              <label><input type="radio" name="interet" value="Je ne sais pas encore"><span>Je ne sais pas encore</span></label>
-            </div>
-          </div>
-
-          <label class="wip-accord" id="wip-accord" for="wip-accord-case">
-            <input type="checkbox" id="wip-accord-case" name="accord" required>
-            <span>J'accepte d'être recontacté par WIP Athletics au sujet de ma séance d'essai et de l'ouverture.</span>
-          </label>
-
-          <button type="submit" class="wip-cta">Réserver ma séance d'essai<i aria-hidden="true">→</i></button>
-
-          <p class="wip-mentions" id="wip-etat" aria-live="polite">Vos coordonnées servent uniquement à vous rappeler pour cette séance et à vous prévenir de l'ouverture. Elles ne sont ni vendues ni transmises. Pour les faire supprimer, écrivez à <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a>.</p>
-        </form>
-
-        <!-- Le moment le plus disponible de toute la visite : le visiteur vient
-             de donner ses coordonnées, il attend une réponse. On lui doit trois
-             choses — une preuve que c'est passé, ce qui va se passer ensuite, et
-             un seul geste suivant. -->
-        <div class="wip-merci" id="wip-merci" role="status">
-          <span class="wip-mono wip-merci-oeil">C'est enregistré</span>
-          <h3 data-merci-titre>Merci. On vous rappelle.</h3>
-          <p>Sous 48 h, pour caler votre créneau et répondre aux questions que vous ne nous avez pas encore posées.</p>
-          <p>D'ici là, ce qui se passe à la salle se voit sur Instagram.</p>
-          <a class="wip-merci-ig wip-coupe" href="https://www.instagram.com/wip.athletic" target="_blank" rel="noopener noreferrer">Suivre @wip.athletic<i aria-hidden="true">&#8599;</i></a>
-          <p class="wip-merci-fin">Pressé ? <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a> — on répond nous-mêmes.</p>
-        </div>
+      <h2>Rejoignez les fondateurs.</h2>
+      <p>Les premiers membres gardent leur tarif à vie. Frais d'inscription et pack de bienvenue offerts.</p>
+      <div class="wip-offres">
+        <a href="https://resawip.app/fondateurs" class="wip-offre wip-coupe" style="--c: var(--d25)">
+          <h3>Cross-training &amp; Hyrox</h3>
+          <span class="wip-offre-prix"><b>85 €</b> TTC / mois</span>
+          <span class="wip-offre-ligne">Séances illimitées, sur réservation selon les places</span>
+          <span class="wip-offre-ligne">50 places fondateur</span>
+          <span class="wip-offre-ligne">Tarif prévu à l'ouverture : 95 € / mois</span>
+          <span class="wip-offre-lien">Voir cette formule →</span>
+        </a>
+        <a href="https://resawip.app/fondateurs" class="wip-offre wip-coupe" style="--c: var(--terre)">
+          <h3>Pole dance</h3>
+          <span class="wip-offre-prix"><b>116 €</b> TTC / mois</span>
+          <span class="wip-offre-ligne">2 séances par semaine</span>
+          <span class="wip-offre-ligne">25 places fondateur</span>
+          <span class="wip-offre-ligne">Tarif prévu à l'ouverture : 129 € / mois</span>
+          <span class="wip-offre-lien">Voir cette formule →</span>
+        </a>
       </div>
-
+      <a href="https://resawip.app/fondateurs" class="wip-cta wip-cta-lg">Prendre ma place<i aria-hidden="true">→</i></a>
+      <p class="wip-mentions">Engagement 12 mois. Le premier mois est réglé à l'inscription, et l'abonnement commence à l'ouverture de la salle. Conditions complètes sur la page de l'offre. Une question ? <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a> ou <a href="tel:+33780335321" style="text-decoration: underline">07 80 33 53 21</a>.</p>
     </div>
   </section>
 
@@ -1287,14 +1068,14 @@ html, body { margin: 0; padding: 0; }
           <address>
             <span>1329 chemin du Roi</span>
             <span>37400 Amboise</span>
-            <span>Ouverture le samedi 31 octobre 2026</span>
+            <span>Ouverture prévue le vendredi 5 février 2027</span>
             <a href="tel:+33780335321">07 80 33 53 21</a>
             <a href="mailto:contact@wipathletics.fr">contact@wipathletics.fr</a>
           </address>
         </div>
-        <nav aria-label="La salle"><span>La salle</span><a href="#espaces">Les espaces</a><a href="#planning">Planning</a><a href="#equipe">L'équipe</a><a href="#galerie">La salle en images</a></nav>
-        <nav aria-label="Pratique"><span>Pratique</span><a href="#reserver">Séance d'essai</a><a href="#premiere-fois">Votre première fois</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1329+chemin+du+Roi,+37400+Amboise,+France" target="_blank" rel="noopener noreferrer">Itinéraire</a></nav>
-        <nav aria-label="Légal"><span>Légal</span><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a></nav>
+        <nav aria-label="La salle"><span>La salle</span><a href="#espaces">Les espaces</a><a href="#equipe">L'équipe</a><a href="#galerie">La salle en images</a></nav>
+        <nav aria-label="Pratique"><span>Pratique</span><a href="#fondateurs">Offre fondateur</a><a href="#premiere-fois">Votre première fois</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1329+chemin+du+Roi,+37400+Amboise,+France" target="_blank" rel="noopener noreferrer">Itinéraire</a></nav>
+        <nav aria-label="Légal"><span>Légal</span><a href="https://resawip.app/legal/mentions-legales">Mentions légales</a><a href="https://resawip.app/legal/cgu">CGU / CGV</a><a href="https://resawip.app/legal/confidentialite">Politique de confidentialité</a></nav>
       </div>
       <div class="wip-pied-bas">
         <div class="wip-pied-socials"><a href="https://www.instagram.com/wip.athletic" target="_blank" rel="noopener noreferrer">Instagram</a></div>
@@ -1466,714 +1247,381 @@ html, body { margin: 0; padding: 0; }
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(maj);
   }
 
-  /* ————— planning : une discipline et, sur petit écran, un jour —————
-     Les deux critères se combinent dans une seule fonction : un bloc est
-     visible s'il lui reste au moins un créneau après filtrage ET, sous 860 px,
-     s'il est le jour choisi. Les écrire séparément conduisait à ce que le
-     dernier appelé écrase l'autre. */
-  var filtres  = document.querySelectorAll('.wip-filtres button');
-  var onglets  = document.querySelectorAll('.wip-jours-onglets button');
-  var creneaux = document.querySelectorAll('.wip-creneau');
-  var blocs    = document.querySelectorAll('.wip-jour-bloc');
-
-  if (creneaux.length && blocs.length) {
-    var disc = 'tout';
-    var jour = 0;
-    var etroit = window.matchMedia('(max-width: 860px)');
-
-    function majPlanning() {
-      Array.prototype.forEach.call(creneaux, function (c) {
-        c.hidden = !(disc === 'tout' || c.getAttribute('data-d') === disc);
-      });
-      var unSeulJour = etroit.matches;
-      var premierNonVide = -1;
-      Array.prototype.forEach.call(blocs, function (bloc, i) {
-        var reste = bloc.querySelectorAll('.wip-creneau:not([hidden])').length;
-        if (reste > 0 && premierNonVide < 0) premierNonVide = i;
-        bloc.hidden = reste === 0 || (unSeulJour && i !== jour);
-      });
-      /* Le jour choisi n'a plus rien après filtrage : on bascule sur le premier
-         qui a quelque chose, plutôt que de montrer un planning vide. */
-      if (unSeulJour && premierNonVide >= 0 && blocs[jour].hidden) {
-        jour = premierNonVide;
-        blocs[jour].hidden = false;
-      }
-      Array.prototype.forEach.call(onglets, function (o, i) {
-        o.setAttribute('aria-pressed', String(i === jour));
-        var vide = blocs[i].querySelectorAll('.wip-creneau:not([hidden])').length === 0
-                && !(disc === 'tout');
-        o.disabled = vide;
-        o.style.opacity = vide ? '.4' : '';
-      });
-    }
-
-    Array.prototype.forEach.call(filtres, function (b) {
-      b.addEventListener('click', function () {
-        disc = b.getAttribute('data-filtre');
-        Array.prototype.forEach.call(filtres, function (o) { o.setAttribute('aria-pressed', String(o === b)); });
-        majPlanning();
-      });
-    });
-    Array.prototype.forEach.call(onglets, function (b, i) {
-      b.addEventListener('click', function () { jour = i; majPlanning(); });
-    });
-    if (etroit.addEventListener) etroit.addEventListener('change', majPlanning);
-    majPlanning();
-  }
-
-  /* —————————————————————————————————————————————————————————————
-     Fond vidéo du hero.
-
-     Le `src` n'est posé qu'ici, jamais dans le HTML : tant que la décision
-     n'est pas prise, le fichier n'est pas téléchargé.
-
-     CRITÈRE : la connexion, pas la largeur d'écran. La version précédente
-     coupait la vidéo sous 861 px, ce qui privait de fond tous les visiteurs
-     mobiles — y compris ceux en Wi-Fi, qui avalent les 14 Mo sans sourciller.
-     La largeur d'écran était un mauvais indicateur : ce qui coûte cher au
-     visiteur, ce n'est pas la taille de son écran, c'est son forfait. On
-     interroge donc la connexion elle-même. Quand le navigateur ne l'expose
-     pas (Safari, Firefox), on laisse passer : refuser par défaut priverait
-     de vidéo la moitié des visiteurs sans aucune raison.
-
-     Le bouton de pause n'apparaît que si la vidéo tourne vraiment (WCAG
-     2.2.2). Si la lecture automatique est refusée par le navigateur, on
-     retombe simplement sur le fond noir de fonte : rien n'est perdu.
-  ————————————————————————————————————————————————————————————— */
-  var video = document.querySelector('.wip-hero-video');
-  var boutonPause = document.querySelector('.wip-hero-pause');
-
-  if (video && boutonPause) {
-    var animCalme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    /* Économiseur de données activé, ou connexion 3G et en dessous : on
-       s'abstient. 14 Mo sur une 3G de campagne, c'est plus d'une minute
-       d'attente pour une texture décorative — et l'Amboisie n'est pas
-       couverte en fibre partout. */
-    var co = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
-    var reseauMenage = !!(co && (co.saveData === true ||
-        /^(slow-2g|2g|3g)$/.test(co.effectiveType || '')));
-
-    var arretVoulu = false; /* l'utilisateur a explicitement demandé la pause */
-
-    if (!animCalme && !reseauMenage) {
-      video.src = video.getAttribute('data-src');
-      var lecture = video.play();
-      if (lecture && lecture.then) {
-        lecture.then(function () {
-          boutonPause.removeAttribute('hidden');
-          boutonPause.classList.add('actif');
-
-          /* Arrêter le travail hors écran. Décoder la vidéo pour un hero
-             qu'on ne regarde plus, c'est du processeur et de la batterie
-             brûlés pour rien — et sur un portable, ça s'entend. On ne relance
-             que si la pause ne vient pas d'une décision de l'utilisateur. */
-          if ('IntersectionObserver' in window) {
-            new IntersectionObserver(function (entrees) {
-              if (!entrees[0].isIntersecting) { video.pause(); }
-              else if (!arretVoulu) { video.play().catch(function () {}); }
-            }, { threshold: 0 }).observe(document.querySelector('.wip-hero'));
-          }
-        }).catch(function () {
-          /* autoplay refusé : on laisse le fond noir, sans bouton inutile */
-        });
-      }
-    }
-
-    boutonPause.addEventListener('click', function () {
-      arretVoulu = !video.paused;
-      if (arretVoulu) { video.pause(); } else { video.play().catch(function () {}); }
-      boutonPause.querySelector('span').textContent = arretVoulu ? 'Lecture' : 'Pause';
-      boutonPause.querySelector('i').textContent = arretVoulu ? '▶' : '❚❚';
-    });
-  }
-
-
-
-  /* —————————————————————————————————————————————————————————————
-     PRÉ-INSCRIPTION — envoi vers un formulaire Google, sans iframe
-
-     À BRANCHER EN 5 MINUTES (une seule fois) :
-     1. Créer un formulaire sur forms.google.com avec quatre questions
-        « réponse courte » dans cet ordre : Prénom, Téléphone, E-mail,
-        Ce qui vous attire. Aucune n'a besoin d'être obligatoire côté
-        Google : la validation se fait ici.
-     2. Ouvrir l'aperçu du formulaire (l'œil), faire clic droit →
-        « Inspecter » sur chaque champ et relever son name="entry.XXXXXXX".
-        (Variante sans inspecteur : menu ⋮ → « Obtenir le lien de
-        pré-remplissage », remplir n'importe quoi, copier le lien obtenu :
-        les entry.XXXXXXX y sont tous listés.)
-     3. Reporter ci-dessous l'URL d'envoi et les quatre identifiants.
-        L'URL est celle du formulaire avec /viewform remplacé par
-        /formResponse.
-     4. Dans l'onglet « Réponses », cliquer sur l'icône Sheets : les
-        contacts tombent dans un tableur, exportable en CSV.
-
-     Tant que FORM_GOOGLE est vide, le formulaire refuse d'envoyer et
-     renvoie le visiteur vers l'e-mail : on ne lui affiche jamais une
-     confirmation pour un message qui n'est parti nulle part. */
-  var FORM_GOOGLE = 'https://docs.google.com/forms/d/e/1FAIpQLSeWYJ0T8cUv6W5SV6ie6GAgelYkbDZRpmU2fNGXR9jUIJcz5g/formResponse';
-  var CHAMPS = {
-    prenom:  'entry.212895258',
-    tel:     'entry.1753986031',
-    email:   'entry.705412579',
-    interet: 'entry.853458798',
-    accord:  'entry.516110398'
-  };
-
-  /* Le consentement est une question à part côté Google, et sa valeur doit
-     correspondre AU MOT PRÈS à l'option déclarée là-bas : une case à cocher
-     rejette toute valeur qu'elle ne connaît pas. Copiée telle quelle depuis
-     le lien de pré-remplissage — sans le point final que porte le texte
-     affiché sur la page. */
-  var ACCORD_GOOGLE = "J'accepte d'être recontacté par WIP Athletics au sujet de ma séance d'essai et de l'ouverture";
-
-  var formulaire = document.getElementById('wip-form');
-  if (formulaire) {
-    var bloc    = document.getElementById('wip-inscription');
-    var merci   = document.getElementById('wip-merci');
-    var etat    = document.getElementById('wip-etat');
-    var accord  = document.getElementById('wip-accord');
-    var etatInitial = etat.innerHTML;
-
-    function champDe(id) { return document.getElementById(id).closest('.wip-champ'); }
-    function marquer(el, faux) { el.classList.toggle('wip-err', faux); return !faux; }
-
-    /* Les espaces, points et tirets sont légitimes quand on tape un numéro :
-       on les retire avant de vérifier plutôt que de refuser la saisie. */
-    function telValide(v) { return /^(?:\+33|0)\d{9}$/.test(v.replace(/[\s.\-()]/g, '')); }
-    function mailValide(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
-
-    /* l'erreur disparaît dès que la personne corrige, pas au prochain envoi */
-    Array.prototype.forEach.call(formulaire.querySelectorAll('input'), function (i) {
-      i.addEventListener('input', function () {
-        var parent = i.closest('.wip-champ') || i.closest('.wip-accord');
-        if (parent) parent.classList.remove('wip-err');
-      });
-    });
-
-    formulaire.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      var prenom = document.getElementById('wip-prenom');
-      var tel    = document.getElementById('wip-tel');
-      var email  = document.getElementById('wip-email');
-      var case_  = document.getElementById('wip-accord-case');
-      var interet = formulaire.querySelector('input[name="interet"]:checked');
-
-      var ok = marquer(champDe('wip-prenom'), prenom.value.trim().length < 2);
-      ok = marquer(champDe('wip-tel'), !telValide(tel.value)) && ok;
-      ok = marquer(champDe('wip-email'), !mailValide(email.value.trim())) && ok;
-      ok = marquer(accord, !case_.checked) && ok;
-
-      if (!ok) {
-        var premier = formulaire.querySelector('.wip-err input');
-        if (premier) premier.focus();
-        return;
-      }
-
-      if (!FORM_GOOGLE) {
-        etat.innerHTML = 'Le formulaire n\'est pas encore raccordé. Écrivez-nous à <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a>, on vous rappelle.';
-        etat.style.color = 'var(--d25)';
-        return;
-      }
-
-      var bouton = formulaire.querySelector('button[type="submit"]');
-      bouton.disabled = true;
-      bouton.firstChild.nodeValue = 'Envoi…';
-
-      var donnees = new URLSearchParams();
-      donnees.append(CHAMPS.prenom, prenom.value.trim());
-      donnees.append(CHAMPS.tel, tel.value.trim());
-      donnees.append(CHAMPS.email, email.value.trim());
-      /* ⚠ Ne rien envoyer plutôt qu'une valeur inconnue. « Ce qui vous attire »
-         est une question à cases à cocher : Google rejette la réponse ENTIÈRE
-         (erreur 400) si la valeur reçue ne figure pas dans ses options. Un
-         « Non précisé » de politesse aurait fait perdre le contact au lieu de
-         laisser simplement un champ vide. */
-      if (interet) { donnees.append(CHAMPS.interet, interet.value); }
-      donnees.append(CHAMPS.accord, ACCORD_GOOGLE);
-
-      /* Google ne renvoie pas d'en-tête CORS : la réponse est opaque et
-         illisible, mais la requête part bien. Seule une exception réseau
-         signale un vrai échec — c'est elle qu'on rattrape. */
-      fetch(FORM_GOOGLE, { method: 'POST', mode: 'no-cors', body: donnees })
-        .then(function () {
-          /* Le prénom vient d'être saisi : on s'en sert. Un remerciement nommé
-             prouve mieux que n'importe quelle formule que la saisie est bien
-             arrivée. `textContent` et non `innerHTML` : ce qui vient d'un champ
-             de saisie ne se réinjecte jamais en HTML. */
-          var quiCest = prenom.value.trim();
-          var titre = merci.querySelector('[data-merci-titre]');
-          if (quiCest && titre) {
-            quiCest = quiCest.charAt(0).toUpperCase() + quiCest.slice(1);
-            titre.textContent = 'Merci ' + quiCest + '. On vous rappelle.';
-          }
-
-          bloc.classList.add('wip-envoye');
-          merci.classList.add('vu-envoye');
-          merci.setAttribute('tabindex', '-1');
-          merci.focus();
-
-          /* Le formulaire fait plus d'un écran sur téléphone : sans ce recentrage,
-             la confirmation pouvait apparaître hors du champ de vision et le
-             visiteur croire que rien ne s'était passé.
-
-             Deux précautions, l'une et l'autre mesurées :
-             1. deux frames d'attente — masquer le formulaire raccourcit la page
-                d'un coup, un scroll calculé avant ce recalcul vise une position
-                qui n'existe déjà plus ;
-             2. un second passage 700 ms plus tard — pendant un défilement long,
-                les images en `loading="lazy"` traversées se chargent et allongent
-                la page (mesuré : +532 px), si bien que le trajet fluide atterrit
-                à côté de sa cible. Le rattrapage se fait sans animation, et ne
-                fait rien du tout si le bloc est déjà entièrement visible : le
-                visiteur qui vient de cliquer est en général déjà devant. */
-          var doux = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          var recentrer = function (anime) {
-            var r = merci.getBoundingClientRect();
-            if (r.top >= 0 && r.bottom <= window.innerHeight) { return; }
-            merci.scrollIntoView({ block: 'center', behavior: anime ? 'smooth' : 'auto' });
-          };
-          requestAnimationFrame(function () {
-            requestAnimationFrame(function () {
-              recentrer(doux);
-              setTimeout(function () { recentrer(false); }, 700);
-            });
-          });
-        })
-        .catch(function () {
-          bouton.disabled = false;
-          bouton.firstChild.nodeValue = 'Réserver ma séance d\'essai';
-          etat.innerHTML = 'L\'envoi a échoué. Réessayez, ou écrivez-nous à <a href="mailto:contact@wipathletics.fr" style="text-decoration: underline">contact@wipathletics.fr</a>.';
-          etat.style.color = 'var(--d25)';
-        });
-    });
-
-    /* si la personne repart d'un envoi échoué, on rend les mentions d'origine */
-    formulaire.addEventListener('input', function () {
-      if (etat.style.color) { etat.innerHTML = etatInitial; etat.style.color = ''; }
-    });
-  }
-
-
 })();
 
 </script>
 
 <script type="application/ld+json">
 {
-    "@context":  "https://schema.org",
-    "@graph":  [
-                   {
-                       "@type":  [
-                                     "HealthClub",
-                                     "ExerciseGym"
-                                 ],
-                       "@id":  "https://wipathletics.fr/#salle",
-                       "name":  "WIP Athletics",
-                       "alternateName":  "WIP Athletics Amboise",
-                       "legalName":  "W.I.P Athletics",
-                       "description":  "Salle de sport à Amboise (37), à 25 min de Tours : cross-training, préparation Hyrox, pole dance, haltérophilie et open gym sur 1 000 m². Cours en petits groupes de 12 personnes maximum, tous niveaux, du grand débutant au confirmé. Ouverture le samedi 31 octobre 2026.",
-                       "slogan":  "Work. Improve. Progress.",
-                       "url":  "https://wipathletics.fr/",
-                       "logo":  "https://wipathletics.fr/logo/png/wip-logo-principal-noir@2400.png",
-                       "image":  "https://wipathletics.fr/media/og-wip-athletics.jpg",
-                       "telephone":  "+33780335321",
-                       "email":  "contact@wipathletics.fr",
-                       "currenciesAccepted":  "EUR",
-                       "paymentAccepted":  "Carte bancaire, prélèvement, espèces",
-                       "priceRange":  "€€",
-                       "publicAccess":  true,
-                       "foundingDate":  "2026",
-                       "address":  {
-                                       "@type":  "PostalAddress",
-                                       "streetAddress":  "1329 chemin du Roi",
-                                       "addressLocality":  "Amboise",
-                                       "postalCode":  "37400",
-                                       "addressRegion":  "Centre-Val de Loire",
-                                       "addressCountry":  "FR"
-                                   },
-                       "geo":  {
-                                   "@type":  "GeoCoordinates",
-                                   "latitude":  47.413271,
-                                   "longitude":  1.013674
-                               },
-                       "hasMap":  "https://www.google.com/maps/search/?api=1\u0026query=1329+chemin+du+Roi,+37400+Amboise,+France",
-                       "areaServed":  [
-                                          "Amboise",
-                                          "Nazelles-Négron",
-                                          "Pocé-sur-Cisse",
-                                          "Vouvray",
-                                          "Montlouis-sur-Loire",
-                                          "Bléré",
-                                          "Château-Renault",
-                                          "Saint-Règle",
-                                          "Limeray",
-                                          "Tours",
-                                          "Tours Est",
-                                          "Indre-et-Loire",
-                                          "Val de Loire"
-                                      ],
-                       "sameAs":  [
-                                      "https://www.instagram.com/wip.athletic"
-                                  ],
-                       "memberOf":  {
-                                        "@type":  "Organization",
-                                        "name":  "HYROX",
-                                        "url":  "https://hyrox.com/",
-                                        "description":  "Réseau international de salles affiliées à la course HYROX."
-                                    },
-                       "knowsAbout":  [
-                                          "Cross training",
-                                          "Entraînement fonctionnel",
-                                          "Préparation physique Hyrox",
-                                          "Course HYROX",
-                                          "Pole dance",
-                                          "Disciplines aériennes",
-                                          "Haltérophilie",
-                                          "Arraché et épaulé-jeté",
-                                          "Musculation",
-                                          "Renforcement musculaire",
-                                          "Conditionnement physique",
-                                          "Coaching sportif",
-                                          "Remise en forme",
-                                          "Open gym",
-                                          "WOD - entraînement du jour",
-                                          "AMRAP",
-                                          "EMOM",
-                                          "Séance benchmark",
-                                          "Adaptation des mouvements (scaling)",
-                                          "Gymnastique aux anneaux",
-                                          "Rameur et ski erg",
-                                          "Sled push et sled pull"
-                                      ],
-                       "openingHoursSpecification":  [
-                                                         {
-                                                             "@type":  "OpeningHoursSpecification",
-                                                             "dayOfWeek":  [
-                                                                               "Monday",
-                                                                               "Tuesday",
-                                                                               "Wednesday",
-                                                                               "Thursday",
-                                                                               "Friday"
-                                                                           ],
-                                                             "opens":  "06:30",
-                                                             "closes":  "22:00",
-                                                             "validFrom":  "2026-10-31"
-                                                         },
-                                                         {
-                                                             "@type":  "OpeningHoursSpecification",
-                                                             "dayOfWeek":  "Saturday",
-                                                             "opens":  "08:00",
-                                                             "closes":  "18:00",
-                                                             "validFrom":  "2026-10-31"
-                                                         }
-                                                     ],
-                       "amenityFeature":  [
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Vestiaires neufs",
-                                                  "value":  true
-                                              },
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Douches individuelles",
-                                                  "value":  true
-                                              },
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Accès PMR",
-                                                  "value":  true
-                                              },
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Parking gratuit, 40 places",
-                                                  "value":  true
-                                              },
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Surface de 1 000 m²",
-                                                  "value":  true
-                                              },
-                                              {
-                                                  "@type":  "LocationFeatureSpecification",
-                                                  "name":  "Cours limités à 12 personnes",
-                                                  "value":  true
-                                              }
-                                          ],
-                       "employee":  [
-                                        {
-                                            "@type":  "Person",
-                                            "name":  "Sébastien",
-                                            "jobTitle":  "Coach cross-training et Hyrox, cofondateur",
-                                            "worksFor":  {
-                                                             "@id":  "https://wipathletics.fr/#salle"
-                                                         }
-                                        },
-                                        {
-                                            "@type":  "Person",
-                                            "name":  "Simon",
-                                            "jobTitle":  "Coach cross-training et haltérophilie, cofondateur",
-                                            "worksFor":  {
-                                                             "@id":  "https://wipathletics.fr/#salle"
-                                                         }
-                                        }
-                                    ],
-                       "hasOfferCatalog":  {
-                                               "@type":  "OfferCatalog",
-                                               "name":  "Activités de WIP Athletics à Amboise",
-                                               "itemListElement":  [
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Cours de cross-training en petit groupe à Amboise",
-                                                                                               "alternateName":  "Entraînement fonctionnel",
-                                                                                               "description":  "Entraînement fonctionnel en groupe de 12 personnes maximum : barres, anneaux, rameurs, sled, ski erg. Chaque mouvement du jour a une version débutante écrite à côté de la version prescrite.",
-                                                                                               "serviceType":  "Cross training",
-                                                                                               "areaServed":  "Amboise",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Préparation aux courses Hyrox à Amboise",
-                                                                                               "alternateName":  "Créneaux Hyrox en salle affiliée",
-                                                                                               "description":  "Quatre créneaux par semaine sur le format officiel : 8 km de course fractionnés par huit ateliers de force, un kilomètre avant chacun — ski erg 1 000 m, sled push 50 m, sled pull 50 m, burpees broad jump 80 m, rameur 1 000 m, farmers carry 200 m, sandbag lunges 100 m, wall balls 100 répétitions. Ouvert sans objectif de compétition.",
-                                                                                               "serviceType":  "Préparation Hyrox",
-                                                                                               "areaServed":  [
-                                                                                                                  "Amboise",
-                                                                                                                  "Tours",
-                                                                                                                  "Indre-et-Loire"
-                                                                                                              ],
-                                                                                               "url":  "https://wipathletics.fr/#hyrox",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Cours de pole dance et disciplines aériennes à Amboise",
-                                                                                               "description":  "Pole dance et aérien dans un espace dédié, rideaux occultants, cours en petit groupe du niveau découverte au confirmé.",
-                                                                                               "serviceType":  "Pole dance",
-                                                                                               "areaServed":  "Amboise",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Haltérophilie et travail de la barre",
-                                                                                               "description":  "Plateforme d\u0027haltérophilie accessible en open gym, et suivi de la progression technique par un coach spécialisé.",
-                                                                                               "serviceType":  "Haltérophilie",
-                                                                                               "areaServed":  "Amboise",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Open gym en accès libre",
-                                                                                               "description":  "70 m² en accès libre : rack, haltères, machines, plateforme d\u0027haltérophilie. Vous venez quand vous voulez, un coach est toujours dans la salle si vous avez une question.",
-                                                                                               "serviceType":  "Open gym",
-                                                                                               "areaServed":  "Amboise",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Coaching sportif individuel à Amboise",
-                                                                                               "description":  "Séances en tête-à-tête avec un coach, pour débuter, reprendre après une interruption ou préparer un objectif précis.",
-                                                                                               "serviceType":  "Coaching individuel",
-                                                                                               "areaServed":  "Amboise",
-                                                                                               "provider":  {
-                                                                                                                "@id":  "https://wipathletics.fr/#salle"
-                                                                                                            }
-                                                                                           }
-                                                                       },
-                                                                       {
-                                                                           "@type":  "Offer",
-                                                                           "itemOffered":  {
-                                                                                               "@type":  "Service",
-                                                                                               "name":  "Séance d\u0027essai offerte",
-                                                                                               "description":  "Visite du lieu, discussion et une vraie séance adaptée à votre niveau. Offerte et sans engagement, à partir du 31 octobre 2026."
-                                                                                           },
-                                                                           "price":  "0",
-                                                                           "priceCurrency":  "EUR",
-                                                                           "availabilityStarts":  "2026-10-31"
-                                                                       }
-                                                                   ]
-                                           }
-                   },
-                   {
-                       "@type":  "Event",
-                       "@id":  "https://wipathletics.fr/#ouverture",
-                       "name":  "Ouverture de WIP Athletics — portes ouvertes à Amboise",
-                       "description":  "WIP Athletics ouvre ses 1 000 m² à Amboise : cross-training, Hyrox, pole dance, haltérophilie et open gym. Portes ouvertes, visite du lieu et séances d\u0027essai offertes.",
-                       "startDate":  "2026-10-31T08:00:00+01:00",
-                       "endDate":  "2026-10-31T18:00:00+01:00",
-                       "eventStatus":  "https://schema.org/EventScheduled",
-                       "eventAttendanceMode":  "https://schema.org/OfflineEventAttendanceMode",
-                       "isAccessibleForFree":  true,
-                       "image":  "https://wipathletics.fr/media/og-wip-athletics.jpg",
-                       "url":  "https://wipathletics.fr/#reserver",
-                       "organizer":  {
-                                         "@id":  "https://wipathletics.fr/#salle"
-                                     },
-                       "performer":  {
-                                         "@id":  "https://wipathletics.fr/#salle"
-                                     },
-                       "location":  {
-                                        "@type":  "Place",
-                                        "name":  "WIP Athletics",
-                                        "address":  {
-                                                        "@type":  "PostalAddress",
-                                                        "streetAddress":  "1329 chemin du Roi",
-                                                        "addressLocality":  "Amboise",
-                                                        "postalCode":  "37400",
-                                                        "addressRegion":  "Centre-Val de Loire",
-                                                        "addressCountry":  "FR"
-                                                    }
-                                    },
-                       "offers":  {
-                                      "@type":  "Offer",
-                                      "name":  "Séance d\u0027essai offerte",
-                                      "price":  "0",
-                                      "priceCurrency":  "EUR",
-                                      "availability":  "https://schema.org/InStock",
-                                      "validFrom":  "2026-08-21",
-                                      "url":  "https://wipathletics.fr/#reserver"
-                                  }
-                   },
-                   {
-                       "@type":  "WebSite",
-                       "@id":  "https://wipathletics.fr/#site",
-                       "url":  "https://wipathletics.fr/",
-                       "name":  "WIP Athletics",
-                       "inLanguage":  "fr-FR",
-                       "publisher":  {
-                                         "@id":  "https://wipathletics.fr/#salle"
-                                     }
-                   },
-                   {
-                       "@type":  [
-                                     "WebPage",
-                                     "FAQPage"
-                                 ],
-                       "@id":  "https://wipathletics.fr/#page",
-                       "url":  "https://wipathletics.fr/",
-                       "name":  "Salle de sport à Amboise (37) : cross-training, Hyrox, pole dance",
-                       "description":  "Salle de sport à Amboise (37), à 25 min de Tours : cross-training, préparation Hyrox, pole dance, haltérophilie et open gym sur 1 000 m². Ouverture le samedi 31 octobre 2026.",
-                       "inLanguage":  "fr-FR",
-                       "isPartOf":  {
-                                        "@id":  "https://wipathletics.fr/#site"
-                                    },
-                       "about":  {
-                                     "@id":  "https://wipathletics.fr/#salle"
-                                 },
-                       "primaryImageOfPage":  "https://wipathletics.fr/media/og-wip-athletics.jpg",
-                       "mainEntity":  [
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Peut-on venir sans avoir jamais mis les pieds dans une salle de sport ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "C\u0027est le profil le plus fréquent chez nous, et de loin. La séance découverte est faite exactement pour ça : on ne vous met pas dans un cours, on vous fait visiter et on bouge à deux."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Faut-il être en forme avant de commencer le cross-training ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Non. C\u0027est comme attendre de savoir nager pour prendre un cours de natation. On adapte les charges et les mouvements dès la première minute — c\u0027est le métier du coach, pas une faveur."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Y a-t-il un âge limite pour s\u0027inscrire ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Nos adhérents vont de 16 à 71 ans. Les mouvements sont les mêmes que ceux de la vie courante : se relever, porter, pousser. Ils deviennent plus utiles avec l\u0027âge, pas moins."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Faut-il être à l\u0027aise avec le regard des autres ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Personne ne regarde. Tout le monde est occupé à finir sa propre série. Et si vous préférez commencer seul, l\u0027Open Gym et le coaching individuel existent pour ça."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Quelles activités pratique-t-on à WIP Athletics ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Quatre espaces sur 1 000 m² : le cross-training et la préparation Hyrox sur 420 m², le studio de pole dance et d\u0027aérien sur 80 m², l\u0027open gym en accès libre sur 70 m² avec sa plateforme d\u0027haltérophilie, et une zone chill de 60 m² avec café. Les cours collectifs sont limités à 12 personnes."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "C\u0027est quoi le cross-training ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Le nom générique de la pratique : une séance courte et variée qui mélange gymnastique, port de charge et cardio, différente chaque jour. C\u0027est la même méthode que dans les salles qui l\u0027exploitent sous une licence américaine — enseigne différente, licence en moins. Chaque mouvement du jour a une version allégée écrite à côté de la version prescrite."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Quelle est la différence entre le cross-training et le Hyrox ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Le cross-training est une méthode d\u0027entraînement : une séance différente chaque jour. Le Hyrox est un format de course : huit kilomètres entrecoupés de huit ateliers de force, toujours les mêmes, partout dans le monde. On s\u0027entraîne en cross-training, on court un Hyrox — et c\u0027est ce format identique partout qui permet de comparer un temps fait à Amboise avec un temps fait à Hambourg."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Faut-il faire de la compétition pour venir sur les créneaux Hyrox ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Non. Le format est un excellent entraînement d\u0027endurance et beaucoup s\u0027y inscrivent sans jamais prendre de dossard. Ceux qui en prennent un sont suivis par Simon, qui encadre la préparation aux courses."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Où se trouve la salle et comment s\u0027y garer ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Au 1329 chemin du Roi, 37400 Amboise, à dix minutes du centre d\u0027Amboise et vingt-cinq minutes de Tours. 1 000 m² sous charpente, hauteur libre de 4,20 m, parking gratuit de 40 places devant la porte. Vestiaires neufs, douches individuelles, accès PMR complet."
-                                                                 }
-                                          },
-                                          {
-                                              "@type":  "Question",
-                                              "name":  "Comment réserver une séance d\u0027essai ?",
-                                              "acceptedAnswer":  {
-                                                                     "@type":  "Answer",
-                                                                     "text":  "Les formules dépendent de ce que vous voulez pratiquer, de votre rythme et de vos horaires : on en discute cinq minutes au téléphone, puis on vous accueille sur place. La séance d\u0027essai est offerte et sans engagement. Elle se réserve dès maintenant, pour un créneau à partir du 31 octobre 2026."
-                                                                 }
-                                          }
-                                      ]
-                   }
-               ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "HealthClub",
+    "ExerciseGym"
+   ],
+   "@id": "https://wipathletics.fr/#salle",
+   "name": "WIP Athletics",
+   "alternateName": "WIP Athletics Amboise",
+   "legalName": "W.I.P Athletics",
+   "description": "Salle de sport à Amboise (37), à 25 min de Tours : cross-training, préparation Hyrox, pole dance, haltérophilie et open gym. Cours en petits groupes de 12 personnes maximum, tous niveaux, du grand débutant au confirmé. Ouverture prévue le vendredi 5 février 2027.",
+   "slogan": "Work. Improve. Progress.",
+   "url": "https://wipathletics.fr/",
+   "logo": "https://wipathletics.fr/logo/png/wip-logo-principal-noir@2400.png",
+   "image": "https://wipathletics.fr/og-wip-athletics-2027.jpg",
+   "telephone": "+33780335321",
+   "email": "contact@wipathletics.fr",
+   "currenciesAccepted": "EUR",
+   "paymentAccepted": "Carte bancaire, prélèvement, espèces",
+   "priceRange": "€€",
+   "publicAccess": true,
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1329 chemin du Roi",
+    "addressLocality": "Amboise",
+    "postalCode": "37400",
+    "addressRegion": "Centre-Val de Loire",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.413271,
+    "longitude": 1.013674
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=1329+chemin+du+Roi,+37400+Amboise,+France",
+   "areaServed": [
+    "Amboise",
+    "Nazelles-Négron",
+    "Pocé-sur-Cisse",
+    "Vouvray",
+    "Montlouis-sur-Loire",
+    "Bléré",
+    "Château-Renault",
+    "Saint-Règle",
+    "Limeray",
+    "Tours",
+    "Tours Est",
+    "Indre-et-Loire",
+    "Val de Loire"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/wip.athletic"
+   ],
+   "memberOf": {
+    "@type": "Organization",
+    "name": "HYROX",
+    "url": "https://hyrox.com/",
+    "description": "Réseau international de salles affiliées à la course HYROX."
+   },
+   "knowsAbout": [
+    "Cross training",
+    "Entraînement fonctionnel",
+    "Préparation physique Hyrox",
+    "Course HYROX",
+    "Pole dance",
+    "Disciplines aériennes",
+    "Haltérophilie",
+    "Arraché et épaulé-jeté",
+    "Musculation",
+    "Renforcement musculaire",
+    "Conditionnement physique",
+    "Coaching sportif",
+    "Remise en forme",
+    "Open gym",
+    "WOD - entraînement du jour",
+    "AMRAP",
+    "EMOM",
+    "Séance benchmark",
+    "Adaptation des mouvements (scaling)",
+    "Gymnastique aux anneaux",
+    "Rameur et ski erg",
+    "Sled push et sled pull"
+   ],
+   "amenityFeature": [
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Vestiaires neufs",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Douches individuelles",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Accès PMR",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Cours limités à 12 personnes",
+     "value": true
+    }
+   ],
+   "employee": [
+    {
+     "@type": "Person",
+     "name": "Sébastien",
+     "jobTitle": "Coach cross-training et Hyrox, cofondateur",
+     "worksFor": {
+      "@id": "https://wipathletics.fr/#salle"
+     }
+    },
+    {
+     "@type": "Person",
+     "name": "Simon",
+     "jobTitle": "Coach cross-training et haltérophilie, cofondateur",
+     "worksFor": {
+      "@id": "https://wipathletics.fr/#salle"
+     }
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Activités de WIP Athletics à Amboise",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Offre fondateur — Cross-training et Hyrox illimité",
+      "url": "https://resawip.app/fondateurs",
+      "price": "85",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "price": "85",
+       "priceCurrency": "EUR",
+       "billingDuration": "P1M",
+       "valueAddedTaxIncluded": true
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cross-training et Hyrox illimité",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "Offre fondateur — Pole dance, 2 séances par semaine",
+      "url": "https://resawip.app/fondateurs",
+      "price": "116",
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "price": "116",
+       "priceCurrency": "EUR",
+       "billingDuration": "P1M",
+       "valueAddedTaxIncluded": true
+      },
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Pole dance, 2 séances par semaine",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cours de cross-training en petit groupe à Amboise",
+       "alternateName": "Entraînement fonctionnel",
+       "description": "Entraînement fonctionnel en groupe de 12 personnes maximum : barres, anneaux, rameurs, sled, ski erg. Chaque mouvement du jour a une version débutante écrite à côté de la version prescrite.",
+       "serviceType": "Cross training",
+       "areaServed": "Amboise",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Préparation aux courses Hyrox à Amboise",
+       "alternateName": "Créneaux Hyrox en salle affiliée",
+       "description": "Des créneaux dédiés sur le format officiel : 8 km de course fractionnés par huit ateliers de force, un kilomètre avant chacun — ski erg 1 000 m, sled push 50 m, sled pull 50 m, burpees broad jump 80 m, rameur 1 000 m, farmers carry 200 m, sandbag lunges 100 m, wall balls 100 répétitions. Ouvert sans objectif de compétition.",
+       "serviceType": "Préparation Hyrox",
+       "areaServed": [
+        "Amboise",
+        "Tours",
+        "Indre-et-Loire"
+       ],
+       "url": "https://wipathletics.fr/#espaces",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Cours de pole dance et disciplines aériennes à Amboise",
+       "description": "Pole dance et aérien dans un espace dédié, rideaux occultants, cours en petit groupe du niveau découverte au confirmé.",
+       "serviceType": "Pole dance",
+       "areaServed": "Amboise",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Haltérophilie et travail de la barre",
+       "description": "Plateforme d'haltérophilie accessible en open gym, et suivi de la progression technique par un coach spécialisé.",
+       "serviceType": "Haltérophilie",
+       "areaServed": "Amboise",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Open gym sur réservation",
+       "description": "Un espace pour suivre votre propre programme : racks, haltères, machines et plateforme d'haltérophilie, sur créneau réservé. Un coach reste dans la salle si vous avez une question.",
+       "serviceType": "Open gym",
+       "areaServed": "Amboise",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Coaching sportif individuel à Amboise",
+       "description": "Séances en tête-à-tête avec un coach, pour débuter, reprendre après une interruption ou préparer un objectif précis.",
+       "serviceType": "Coaching individuel",
+       "areaServed": "Amboise",
+       "provider": {
+        "@id": "https://wipathletics.fr/#salle"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://wipathletics.fr/#site",
+   "url": "https://wipathletics.fr/",
+   "name": "WIP Athletics",
+   "inLanguage": "fr-FR",
+   "publisher": {
+    "@id": "https://wipathletics.fr/#salle"
+   }
+  },
+  {
+   "@type": [
+    "WebPage",
+    "FAQPage"
+   ],
+   "@id": "https://wipathletics.fr/#page",
+   "url": "https://wipathletics.fr/",
+   "name": "Salle de sport à Amboise (37) : cross-training, Hyrox, pole dance",
+   "description": "Salle de sport à Amboise (37), à 25 min de Tours : cross-training, préparation Hyrox, pole dance, haltérophilie et open gym. Ouverture prévue le vendredi 5 février 2027.",
+   "inLanguage": "fr-FR",
+   "isPartOf": {
+    "@id": "https://wipathletics.fr/#site"
+   },
+   "about": {
+    "@id": "https://wipathletics.fr/#salle"
+   },
+   "primaryImageOfPage": "https://wipathletics.fr/og-wip-athletics-2027.jpg",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on venir sans avoir jamais mis les pieds dans une salle de sport ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. La séance découverte est faite exactement pour ça : on ne vous met pas dans un cours, on vous fait visiter et on bouge à deux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il être en forme avant de commencer le cross-training ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. C'est comme attendre de savoir nager pour prendre un cours de natation. On adapte les charges et les mouvements dès la première minute — c'est le métier du coach, pas une faveur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Y a-t-il un âge limite pour s'inscrire ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les mouvements sont ceux de la vie courante : se relever, porter, pousser. Ils deviennent plus utiles avec l'âge, pas moins, et le coach adapte chaque séance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il être à l'aise avec le regard des autres ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Personne ne regarde. Tout le monde est occupé à finir sa propre série. Et si vous préférez commencer seul, l'Open Gym et le coaching individuel existent pour ça."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelles activités pratique-t-on à WIP Athletics ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le cross-training et la préparation Hyrox sur le plateau, la pole dance et l'aérien dans un studio dédié, l'open gym sur réservation, et une zone chill avec café. Les cours collectifs sont limités à 12 personnes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "C'est quoi le cross-training ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le nom générique de la pratique : une séance courte et variée qui mélange gymnastique, port de charge et cardio, différente chaque jour. C'est la même méthode que dans les salles qui l'exploitent sous une licence américaine — enseigne différente, licence en moins. Chaque mouvement du jour a une version allégée écrite à côté de la version prescrite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle est la différence entre le cross-training et le Hyrox ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le cross-training est une méthode d'entraînement : une séance différente chaque jour. Le Hyrox est un format de course : huit kilomètres entrecoupés de huit ateliers de force, toujours les mêmes, partout dans le monde. On s'entraîne en cross-training, on court un Hyrox — et c'est ce format identique partout qui permet de comparer un temps fait à Amboise avec un temps fait à Hambourg."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il faire de la compétition pour venir sur les créneaux Hyrox ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. Le format est un excellent entraînement d'endurance, que l'on prenne un dossard ou non."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Où se trouve la salle et comment s'y garer ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Au 1329 chemin du Roi, 37400 Amboise, à dix minutes du centre d'Amboise et vingt-cinq minutes de Tours. Parking gratuit devant la porte, vestiaires neufs, douches individuelles, accès PMR."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment réserver une séance d'essai ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les réservations d'essai ouvriront à l'approche de l'ouverture, prévue le vendredi 5 février 2027. En attendant, l'offre fondateur permet de prendre sa place parmi les premiers membres."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </body>

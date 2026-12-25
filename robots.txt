@@ -1,5 +1,5 @@
 # WIP ATHLETICS — wipathletics.fr
-# Salle de sport à Amboise (37) — ouverture le samedi 31 octobre 2026
+# Salle de sport à Amboise (37) — ouverture le vendredi 5 février 2027 (prévue)
 
 User-agent: *
 Allow: /
